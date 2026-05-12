@@ -1,0 +1,29 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey", "good morning", "good evening", "how are you?"],
+      "responses": ["Hello! I am your AI Interview Assistant. How can I help you prepare today?", "Hi there! Ready to practice your interview skills?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "exit", "stop"],
+      "responses": ["Goodbye! Good luck with your preparation.", "See you later! Feel free to return when you want more practice."]
+    },
+    {
+      "tag": "start_interview",
+      "patterns": ["I want to start an interview", "practice interview", "start mock interview", "interview me", "let's begin the interview"],
+      "responses": ["Great! You can configure your interview from the 'Setup Interview' sidebar menu.", "Awesome. Please go to 'Setup Interview' on the left to begin!"]
+    },
+    {
+      "tag": "about",
+      "patterns": ["what is this?", "who are you?", "what can you do?", "how does this work?"],
+      "responses": ["I am an AI-powered interview prep bot. I can ask you HR and technical questions, evaluate your answers using NLP, and provide feedback to help you improve!"]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": ["I'm not exactly sure what you mean. Could you rephrase?", "I'm still learning! You can try asking me to start an interview or ask what I can do."]
+    }
+  ]
+}

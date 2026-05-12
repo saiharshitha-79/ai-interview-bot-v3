@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+history.db
+temp_audio_*.mp3
+.streamlit/

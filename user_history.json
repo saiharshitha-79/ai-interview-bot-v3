@@ -1,0 +1,20 @@
+[
+    {
+        "question": "Tell me about yourself.",
+        "category": "HR",
+        "score": 2,
+        "timestamp": "2026-04-16 23:25:29"
+    },
+    {
+        "question": "What is a dictionary in Python?",
+        "category": "Technical_Python",
+        "score": 6,
+        "timestamp": "2026-04-16 23:35:02"
+    },
+    {
+        "question": "What is indexing in a database?",
+        "category": "Technical_DBMS",
+        "score": 4,
+        "timestamp": "2026-04-16 23:35:47"
+    }
+]
